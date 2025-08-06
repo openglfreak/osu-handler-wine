@@ -31,7 +31,6 @@
                         procdir_handle, procdir_next_process */
 #include "notifications.h" /* show_notification */
 #include "static_string.h" /* static_strlen, static_endswith, static_startswith */
-
 #include <assert.h> /* assert */
 #include <ctype.h> /* toupper */
 #include <dirent.h> /* struct dent */
